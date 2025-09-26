@@ -1,0 +1,14 @@
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\bin\Debug\net9.0\EXEMPLO FUNDAMENTOS.exe
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\bin\Debug\net9.0\EXEMPLO FUNDAMENTOS.deps.json
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\bin\Debug\net9.0\EXEMPLO FUNDAMENTOS.runtimeconfig.json
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\bin\Debug\net9.0\EXEMPLO FUNDAMENTOS.dll
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\bin\Debug\net9.0\EXEMPLO FUNDAMENTOS.pdb
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.AssemblyInfoInputs.cache
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.AssemblyInfo.cs
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.csproj.CoreCompileInputs.cache
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.dll
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\refint\EXEMPLO FUNDAMENTOS.dll
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.pdb
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.genruntimeconfig.cache
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\ref\EXEMPLO FUNDAMENTOS.dll
