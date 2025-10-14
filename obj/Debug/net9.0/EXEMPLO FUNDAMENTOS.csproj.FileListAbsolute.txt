@@ -7,6 +7,7 @@ C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUND
 C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.AssemblyInfoInputs.cache
 C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.AssemblyInfo.cs
 C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.csproj.CoreCompileInputs.cache
+C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.sourcelink.json
 C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.dll
 C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\refint\EXEMPLO FUNDAMENTOS.dll
 C:\Users\gusta\Desktop\Project\EXEMPLO FUNDAMENTOS\obj\Debug\net9.0\EXEMPLO FUNDAMENTOS.pdb

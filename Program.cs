@@ -1,2 +1,9 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using EXEMPLO_FUNDAMENTOS.models;
+
+Pessoa pessoa1 = new Pessoa
+{
+    Nome = "Gusta",
+    Idade = 24
+};
+
+pessoa1.Apresentar();
